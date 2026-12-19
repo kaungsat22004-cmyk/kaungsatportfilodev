@@ -1,0 +1,534 @@
+{
+  "portfolio": {
+    "visual": {
+      "navbar": {
+        "links": [
+          {
+            "label": "About",
+            "path": "#about"
+          },
+          {
+            "label": "Experience",
+            "path": "#experience"
+          },
+          {
+            "label": "Projects",
+            "path": "#projects"
+          },
+          {
+            "label": "Education",
+            "path": "#education"
+          },
+          {
+            "label": "Testimonials",
+            "path": "#testimonials"
+          },
+          {
+            "label": "Blogs",
+            "path": "#blogs"
+          }
+        ]
+      },
+      "home": {
+        "sections": {
+          "banner": true,
+          "about": true,
+          "experience": true,
+          "project": true,
+          "education": true,
+          "testimonial": true,
+          "blogs": true
+        }
+      }
+    },
+    "personalInfo": {
+      "name": "Kaung Sat Han",
+      "title": "5th-Year Mechanical Engineering Student | AI/ML Engineer & Full-Stack Web Developer",
+      "location": "Thanlyin, Myanmar",
+      "avatar": "/assets/aistudio/IMG_20261126_122803_848_bdbe497b.jpg",
+      "bio": "I am a fifth-year Mechanical Engineering student, AI/ML engineer, and full-stack web and app developer. On the mechanical and hardware side, I work across ICE, heat transfer, fluid mechanics, gas turbines, vibration and control, manufacturing technology, materials, strength of materials, statics and dynamics, theory and design of machines, AutoCAD, and workshop practices—alongside embedded and CNC prototyping with Raspberry Pi, ESP32, Arduino, and LinuxCNC. On the software and AI side, I build models and applications with Python, TensorFlow, PyTorch, scikit-learn, HTML, CSS, JavaScript, TypeScript, Next.js, Tailwind CSS, PHP, native Kotlin, and databases including SQL, MySQL, MongoDB, DuckDB, and PineconeDB, while also exploring network security basics with Kali Linux, Nmap, Wireshark, and TryHackMe."
+    },
+    "aboutFocus": [
+      {
+        "id": "quantum-ai",
+        "title": "Quantum Computing & Hybrid AI",
+        "description": "Building quantum circuits and hybrid workflows with PennyLane and Qiskit alongside PyTorch and TensorFlow for engineering calculations and medical imaging tasks (such as brain tumor, glioma, and melanin visualization/prediction).",
+        "tags": [
+          "PennyLane",
+          "Qiskit",
+          "PyTorch",
+          "TensorFlow",
+          "Medical Imaging"
+        ]
+      },
+      {
+        "id": "biotech-molecular",
+        "title": "Computational Biology & Drug Discovery",
+        "description": "Exploring viral mutation analysis (including Hantavirus and H5N1) using quantum hardware concepts, protein structure prediction with AlphaFold, and molecular docking workflows using PubChem and DiffDock paired with mechanical engineering context.",
+        "tags": [
+          "AlphaFold",
+          "PubChem",
+          "DiffDock",
+          "Hantavirus / H5N1",
+          "Quantum Hardware"
+        ]
+      },
+      {
+        "id": "mechanical-cnc-embedded",
+        "title": "Mechanical Engineering, CNC & Embedded Hardware",
+        "description": "Working across ICE, heat transfer, fluid mechanics, gas turbines, vibration and control, manufacturing technology, materials, strength of materials, mechanics (statics & dynamics), theory/design of machines, AutoCAD, and workshop practices, plus Raspberry Pi, ESP32, and Arduino prototyping—including leading the design of a LinuxCNC + Raspberry Pi CNC router school project.",
+        "tags": [
+          "LinuxCNC",
+          "Raspberry Pi",
+          "ESP32 / Arduino",
+          "AutoCAD",
+          "Thermofluids & Vibration"
+        ]
+      },
+      {
+        "id": "web-mobile-security",
+        "title": "Full-Stack Web, Mobile & Security Basics",
+        "description": "Prototyping web apps, landing pages, and native Kotlin apps using Python, HTML, CSS, JavaScript, TypeScript, Next.js, Tailwind CSS, PHP, SQL, MongoDB, DuckDB, and PineconeDB, alongside foundational security exploration with Kali Linux, Nmap, Wireshark, and TryHackMe.",
+        "tags": [
+          "Next.js / TypeScript",
+          "Native Kotlin",
+          "SQL / DuckDB / PineconeDB",
+          "Kali Linux & Wireshark"
+        ]
+      }
+    ],
+    "contactInfo": {
+      "email": "kaungsat22004@gmail.com",
+      "phone": "+95 9 000 000 000",
+      "linkedin": "https://linkedin.com",
+      "github": "https://github.com",
+      "twitter": "https://x.com",
+      "website": "/"
+    },
+    "skills": [
+      {
+        "id": "quantum-ai",
+        "title": "Quantum / AI",
+        "items": [
+          "PennyLane",
+          "Qiskit",
+          "PyTorch",
+          "TensorFlow",
+          "scikit-learn",
+          "Python",
+          "Hybrid Quantum-Classical ML",
+          "Medical Imaging (Brain Tumor, Glioma, Melanin)"
+        ]
+      },
+      {
+        "id": "biotech-molecular",
+        "title": "Biotech / Molecular Workflows",
+        "items": [
+          "AlphaFold",
+          "PubChem",
+          "DiffDock",
+          "Viral Mutation Analysis (Hantavirus, H5N1)",
+          "Molecular Docking",
+          "Protein Structure Prediction",
+          "Quantum Hardware Concepts"
+        ]
+      },
+      {
+        "id": "mechanical-cnc-embedded",
+        "title": "Mechanical / CNC / Embedded Hardware",
+        "items": [
+          "LinuxCNC",
+          "Raspberry Pi",
+          "ESP32",
+          "Arduino",
+          "AutoCAD",
+          "ICE & Gas Turbines",
+          "Heat Transfer & Fluid Mechanics",
+          "Vibration & Control",
+          "Manufacturing Technology",
+          "Strength of Materials & Materials",
+          "Statics, Dynamics & Machine Design",
+          "Workshop Practices"
+        ]
+      },
+      {
+        "id": "web-mobile-security",
+        "title": "Web / Mobile / Security Basics",
+        "items": [
+          "HTML / CSS / JavaScript",
+          "TypeScript",
+          "Next.js",
+          "Tailwind CSS",
+          "PHP",
+          "Native Kotlin",
+          "SQL / MySQL",
+          "MongoDB",
+          "DuckDB",
+          "PineconeDB",
+          "Kali Linux",
+          "Nmap",
+          "Wireshark",
+          "TryHackMe"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "id": "1",
+        "title": "Quantum Hybrid Medical Imaging & Engineering Solver",
+        "category": "Quantum/AI",
+        "description": "Hybrid quantum-classical neural pipelines built with PennyLane, Qiskit, PyTorch, and TensorFlow for medical imaging visualization and prediction (brain tumor, glioma, and melanin) alongside engineering computation workflows.",
+        "longDescription": "Combines parameterized quantum circuits (PQCs) in PennyLane and Qiskit with classical CNN feature extractors in PyTorch and TensorFlow. Supports reproducible training metrics, visual classification heatmaps, and hybrid engineering calculation modules.",
+        "technologies": [
+          "PennyLane",
+          "Qiskit",
+          "PyTorch",
+          "TensorFlow",
+          "Python"
+        ],
+        "metrics": [
+          {
+            "label": "Ansatz Qubits",
+            "value": "4–8 Qubits"
+          },
+          {
+            "label": "Targets",
+            "value": "Tumor / Glioma / Melanin"
+          },
+          {
+            "label": "Pipeline",
+            "value": "Hybrid CNN-PQC"
+          }
+        ],
+        "architecture": [
+          "Classical convolutional backbone reducing medical scan features into compact latent vectors.",
+          "Angle-encoded variational quantum circuit layer implemented with PennyLane and Qiskit backends.",
+          "End-to-end gradient backpropagation via parameter-shift and PyTorch TorchLayer integration."
+        ],
+        "codeSnippet": "import pennylane as qml\nimport torch\n\ndev = qml.device('default.qubit', wires=4)\n\n@qml.qnode(dev, interface='torch')\ndef hybrid_circuit(inputs, weights):\n    qml.AngleEmbedding(inputs, wires=range(4))\n    qml.BasicEntanglerLayers(weights, wires=range(4))\n    return [qml.expval(qml.PauliZ(i)) for i in range(4)]",
+        "live_url": "#project-demo-1",
+        "code_repo_url": "#project-repo-1",
+        "cover": "/assets/aistudio/project_1_815144ac.jpeg"
+      },
+      {
+        "id": "2",
+        "title": "Viral Mutation & Molecular Docking Pipeline",
+        "category": "Biotech/Molecular",
+        "description": "Computational biology workflows combining AlphaFold protein structure prediction, PubChem ligand retrieval, DiffDock molecular docking, and quantum hardware concepts for Hantavirus and H5N1 mutation exploration.",
+        "longDescription": "Structures multi-stage in-silico screening workflows to inspect viral protein variants (including Hantavirus and H5N1), predict structural conformations with AlphaFold, source candidate compounds from PubChem, and evaluate binding poses via DiffDock.",
+        "technologies": [
+          "AlphaFold",
+          "PubChem",
+          "DiffDock",
+          "Qiskit",
+          "Python"
+        ],
+        "metrics": [
+          {
+            "label": "Viruses Studied",
+            "value": "Hantavirus / H5N1"
+          },
+          {
+            "label": "Docking Engine",
+            "value": "DiffDock"
+          },
+          {
+            "label": "Structure Tool",
+            "value": "AlphaFold + PubChem"
+          }
+        ],
+        "architecture": [
+          "Sequence variant preparation for Hantavirus and H5N1 target glycoproteins and polymerases.",
+          "3D structure prediction via AlphaFold paired with ligand SMILES fetching through PubChem APIs.",
+          "Diffusion-based blind docking pose scoring with DiffDock and quantum energy mapping concepts."
+        ],
+        "codeSnippet": "import urllib.request\nimport json\n\ndef fetch_pubchem_smiles(cid: int) -> str:\n    url = f'https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/{cid}/property/CanonicalSMILES/JSON'\n    with urllib.request.urlopen(url) as res:\n        data = json.loads(res.read().decode())\n        return data['PropertyTable']['Properties'][0]['CanonicalSMILES']",
+        "live_url": "#project-demo-2",
+        "code_repo_url": "#project-repo-2",
+        "cover": "/assets/aistudio/project_2_001a1bdf.jpeg"
+      },
+      {
+        "id": "3",
+        "title": "LinuxCNC + Raspberry Pi DIY CNC Router (Team Lead)",
+        "category": "Mechanical/CNC",
+        "description": "Led the design of a DIY CNC router integrating LinuxCNC and Raspberry Pi with AutoCAD framing, mechanical strength and machine design calculations, stepper motion control, and embedded prototyping.",
+        "longDescription": "Team project lead overseeing the mechanical architecture, AutoCAD structural layouts, leadscrew and frame stiffness considerations, and LinuxCNC real-time motion configuration running on Raspberry Pi alongside ESP32 and Arduino auxiliary sensing.",
+        "technologies": [
+          "LinuxCNC",
+          "Raspberry Pi",
+          "AutoCAD",
+          "ESP32",
+          "Arduino"
+        ],
+        "metrics": [
+          {
+            "label": "Role",
+            "value": "Team Project Lead"
+          },
+          {
+            "label": "Controller",
+            "value": "LinuxCNC + RPi"
+          },
+          {
+            "label": "Engineering",
+            "value": "CAD + Motion Control"
+          }
+        ],
+        "architecture": [
+          "Mechanical frame and gantry layout drafted in AutoCAD considering deflection, vibration, and manufacturability.",
+          "Real-time HAL stepgen configuration in LinuxCNC deployed on Raspberry Pi for multi-axis interpolation.",
+          "Auxiliary limit-switch and sensor prototyping verified across ESP32 and Arduino test rigs."
+        ],
+        "codeSnippet": "# LinuxCNC HAL snippet — X-axis stepgen & pin mapping\nloadrt stepgen step_type=0,0,0\nsetp stepgen.0.position-scale 160.0\nsetp stepgen.0.maxvel 25.0\nsetp stepgen.0.maxaccel 250.0\nnet xpos-cmd joint.0.motor-pos-cmd => stepgen.0.position-cmd",
+        "live_url": "#project-demo-3",
+        "code_repo_url": "#project-repo-3",
+        "cover": "/assets/aistudio/project_3_00dc18db.jpeg"
+      },
+      {
+        "id": "4",
+        "title": "Full-Stack Web, Mobile & Security Toolkit",
+        "category": "Web/Mobile/Security",
+        "description": "Full-stack web apps, landing pages, and native Kotlin mobile prototypes built with Next.js, TypeScript, Tailwind CSS, PHP, and multi-engine databases (SQL, MySQL, MongoDB, DuckDB, PineconeDB), paired with Kali Linux & Wireshark network labs.",
+        "longDescription": "A unified collection of web platforms, Android Kotlin apps, analytical DuckDB/PineconeDB data stores, and network packet inspection exercises using Nmap, Wireshark, and TryHackMe.",
+        "technologies": [
+          "Next.js",
+          "TypeScript",
+          "Kotlin",
+          "DuckDB",
+          "PineconeDB",
+          "Wireshark"
+        ],
+        "metrics": [
+          {
+            "label": "Web & Mobile",
+            "value": "Next.js + Kotlin"
+          },
+          {
+            "label": "Data Engines",
+            "value": "SQL / DuckDB / Pinecone"
+          },
+          {
+            "label": "Security Labs",
+            "value": "Kali / Nmap / Wireshark"
+          }
+        ],
+        "architecture": [
+          "Responsive TypeScript, Next.js, Tailwind CSS, and PHP web frontends & backend endpoints.",
+          "Native Kotlin Android interfaces and analytical data pipelines backed by MySQL, MongoDB, DuckDB, and PineconeDB.",
+          "Network reconnaissance and packet capture analysis workflows practiced in Kali Linux and TryHackMe."
+        ],
+        "codeSnippet": "import duckdb\n\ncon = duckdb.connect(':memory:')\ncon.execute('''\n  SELECT component, AVG(vibration_rms) AS rms_avg\n  FROM sensor_logs\n  GROUP BY component\n  ORDER BY rms_avg DESC\n''').fetchall()",
+        "live_url": "#project-demo-4",
+        "code_repo_url": "#project-repo-4",
+        "cover": "/assets/aistudio/project_1_815144ac.jpeg"
+      }
+    ],
+    "workExperience": [
+      {
+        "id": "1",
+        "role": "Team Project Lead — LinuxCNC + Raspberry Pi DIY CNC Router",
+        "category": "Mechanical / CNC / Embedded Hardware",
+        "period": "Mechanical & Hardware Lead",
+        "technologies": [
+          "LinuxCNC",
+          "Raspberry Pi",
+          "AutoCAD",
+          "ESP32",
+          "Arduino",
+          "Manufacturing Technology"
+        ],
+        "description": "Led design work for a CNC router build integrating LinuxCNC and Raspberry Pi with mechanical CAD/manufacturing and motion control principles."
+      },
+      {
+        "id": "2",
+        "role": "Quantum Hybrid Medical Imaging & Molecular Workflows",
+        "category": "Quantum / AI & Biotech / Molecular",
+        "period": "Applied Research & Modeling",
+        "technologies": [
+          "PennyLane",
+          "Qiskit",
+          "PyTorch",
+          "TensorFlow",
+          "AlphaFold",
+          "PubChem",
+          "DiffDock"
+        ],
+        "description": "Combined PyTorch/TensorFlow hybrid training pipelines with PennyLane/Qiskit for medical image analysis (brain tumor, glioma, melanin) and explored AlphaFold, PubChem, and DiffDock workflows for viral mutation and molecular docking research."
+      },
+      {
+        "id": "3",
+        "role": "Web, Mobile & Data/AI Prototypes",
+        "category": "Full-Stack Web, Mobile & Engineering Data",
+        "period": "Software & Analytical Engineering",
+        "technologies": [
+          "Python",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "PHP",
+          "Kotlin",
+          "SQL",
+          "MongoDB",
+          "DuckDB",
+          "PineconeDB"
+        ],
+        "description": "Built websites, landing pages, and native Kotlin apps using Python, Next.js, TypeScript, Tailwind CSS, PHP, and databases (SQL, MongoDB, DuckDB, PineconeDB), plus mechanical vibration/fluid/heat data analysis scripts."
+      },
+      {
+        "id": "4",
+        "role": "Cybersecurity & Systems Exploration",
+        "category": "Web / Mobile / Security Basics",
+        "period": "Systems & Security Labs",
+        "technologies": [
+          "Kali Linux",
+          "Nmap",
+          "Wireshark",
+          "TryHackMe",
+          "Systems & Markets"
+        ],
+        "description": "Practiced network inspection and lab challenges with Kali Linux, Nmap, Wireshark, and TryHackMe while expanding technical and financial literacy across markets and digital assets."
+      }
+    ],
+    "education": [
+      {
+        "id": "1",
+        "institution": "Technological University (Thanlyin)",
+        "degree": "Bachelor of Engineering (B.E.) in Mechanical Engineering — Fifth Year",
+        "description": "Studying core mechanical engineering subjects including ICE, heat transfer, fluid mechanics, gas turbines, vibration and control, manufacturing technology, materials, strength of materials, statics and dynamics, theory and design of machines, AutoCAD, and workshop practices alongside AI/ML, CNC, and embedded hardware projects.",
+        "startDate": "2022",
+        "endDate": "Present"
+      },
+      {
+        "id": "2",
+        "institution": "Technological University (Monywa)",
+        "degree": "Mechanical Engineering — Prior Undergraduate Coursework",
+        "description": "Completed foundational mechanical engineering coursework covering engineering mathematics, statics, mechanics of materials, thermodynamics, and technical drafting prior to continuing fifth-year studies at Thanlyin.",
+        "startDate": "2019",
+        "endDate": "2022"
+      }
+    ],
+    "testimonials": [
+      {
+        "id": "1",
+        "name": "Hnin Wai Lwin",
+        "avatar": "/assets/aistudio/testimonial_1_avatar_f09841b2.jpg",
+        "title": "Mechanical Engineering Collaborator",
+        "company": "CNC Router & Lab Cohort",
+        "feedback": "Kaung Sat Han led the LinuxCNC and Raspberry Pi CNC router design with clarity—connecting AutoCAD geometry, machine design principles, and motion control into a working build."
+      },
+      {
+        "id": "2",
+        "name": "Clara Lin",
+        "avatar": "/assets/aistudio/testimonial_2_avatar_f09841b2.jpg",
+        "title": "Software & AI Peer",
+        "company": "Hybrid AI & Web Study Group",
+        "feedback": "From hybrid PennyLane and PyTorch experiments to full-stack Next.js and Kotlin prototypes, Kaung Sat Han pairs strong engineering rigor with practical software execution."
+      }
+    ]
+  },
+  "blogs": [
+    {
+      "slug": "hybrid-quantum-ml-medical-imaging-pennylane-pytorch",
+      "title": "Hybrid Quantum-Classical Workflows with PennyLane & PyTorch",
+      "description": "Combining variational quantum circuits in PennyLane and Qiskit with classical neural networks for medical imaging and engineering computations.",
+      "publishDate": "November 2026",
+      "readTime": "5 min read",
+      "tags": [
+        "Quantum/AI",
+        "PennyLane",
+        "PyTorch"
+      ],
+      "sections": [
+        {
+          "type": "p",
+          "text": "Hybrid quantum-classical machine learning pairs classical convolutional or dense feature extractors in PyTorch and TensorFlow with parameterized quantum circuits built in PennyLane and Qiskit."
+        },
+        {
+          "type": "h2",
+          "text": "Structuring the Classical-to-Quantum Bottleneck"
+        },
+        {
+          "type": "p",
+          "text": "When working on medical imaging tasks such as brain tumor, glioma, and melanin visualization or prediction, classical layers compress high-dimensional image tensors down to a compact qubit feature vector before angle encoding."
+        },
+        {
+          "type": "code",
+          "language": "python",
+          "code": "import pennylane as qml\n\ndev = qml.device(\"default.qubit\", wires=4)\n\n@qml.qnode(dev, interface=\"torch\")\ndef quantum_layer(inputs, weights):\n    qml.AngleEmbedding(inputs, wires=range(4))\n    qml.BasicEntanglerLayers(weights, wires=range(4))\n    return [qml.expval(qml.PauliZ(i)) for i in range(4)]"
+        },
+        {
+          "type": "blockquote",
+          "text": "Treating quantum circuits as differentiable layers lets you benchmark them cleanly inside standard PyTorch training loops."
+        }
+      ]
+    },
+    {
+      "slug": "linuxcnc-raspberry-pi-cnc-router-design",
+      "title": "Designing a LinuxCNC + Raspberry Pi DIY CNC Router",
+      "description": "Notes from leading a student CNC router build combining AutoCAD mechanical design, strength of materials, and LinuxCNC motion control.",
+      "publishDate": "October 2026",
+      "readTime": "5 min read",
+      "tags": [
+        "Mechanical/CNC",
+        "LinuxCNC",
+        "Raspberry Pi"
+      ],
+      "sections": [
+        {
+          "type": "p",
+          "text": "Building a DIY CNC router brings together core mechanical engineering subjects—statics, dynamics, strength of materials, machine design, and workshop practices—with real-time embedded motion control."
+        },
+        {
+          "type": "h2",
+          "text": "Mechanical Rigidity Meets Motion Tuning"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Draft structural gantry tolerances and fastener alignments in AutoCAD before fabrication.",
+            "Size stepper scales, acceleration limits, and stepgen timing in LinuxCNC running on Raspberry Pi.",
+            "Prototype auxiliary limit switches and sensor readouts cleanly on ESP32 and Arduino boards."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Anchoring software control in physical frame stiffness and vibration control prevents missed steps and keeps cutting tolerances consistent."
+        }
+      ]
+    },
+    {
+      "slug": "alphafold-pubchem-diffdock-molecular-workflows",
+      "title": "Exploring Viral Mutation & Docking with AlphaFold, PubChem & DiffDock",
+      "description": "Connecting protein structure prediction, ligand datasets, and diffusion docking workflows for Hantavirus and H5N1 exploration.",
+      "publishDate": "September 2026",
+      "readTime": "4 min read",
+      "tags": [
+        "Biotech/Molecular",
+        "AlphaFold",
+        "DiffDock"
+      ],
+      "sections": [
+        {
+          "type": "p",
+          "text": "Modern computational biology tools make it practical to chain protein structure prediction, small-molecule retrieval, and blind molecular docking into repeatable Python pipelines."
+        },
+        {
+          "type": "h2",
+          "text": "Workflow Stages"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Inspect viral mutation sequences (such as Hantavirus and H5N1) and generate 3D target conformations with AlphaFold.",
+            "Query PubChem programmatically for canonical ligand SMILES and physicochemical properties.",
+            "Evaluate candidate binding orientations using DiffDock alongside quantum hardware modeling concepts."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Keeping every intermediate structure and binding score logged in SQL or DuckDB makes cross-variant comparisons fast and verifiable."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "CodingAsia: DevFolio",
+  "description": "A high-performance, interactive portfolio built with Next.js, featuring seamless MDX integration and professional mechanical engineering project showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

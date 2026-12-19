@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "hybrid-quantum-ml-medical-imaging-pennylane-pytorch",
+    "title": "Hybrid Quantum-Classical Workflows with PennyLane & PyTorch",
+    "description": "Combining variational quantum circuits in PennyLane and Qiskit with classical neural networks for medical imaging and engineering computations.",
+    "publishDate": "November 2026",
+    "readTime": "5 min read",
+    "tags": ["Quantum/AI", "PennyLane", "PyTorch"],
+    "sections": [
+      {
+        "type": "p",
+        "text": "Hybrid quantum-classical machine learning pairs classical convolutional or dense feature extractors in PyTorch and TensorFlow with parameterized quantum circuits built in PennyLane and Qiskit."
+      },
+      {
+        "type": "h2",
+        "text": "Structuring the Classical-to-Quantum Bottleneck"
+      },
+      {
+        "type": "p",
+        "text": "When working on medical imaging tasks such as brain tumor, glioma, and melanin visualization or prediction, classical layers compress high-dimensional image tensors down to a compact qubit feature vector before angle encoding."
+      },
+      {
+        "type": "code",
+        "language": "python",
+        "code": "import pennylane as qml\n\ndev = qml.device(\"default.qubit\", wires=4)\n\n@qml.qnode(dev, interface=\"torch\")\ndef quantum_layer(inputs, weights):\n    qml.AngleEmbedding(inputs, wires=range(4))\n    qml.BasicEntanglerLayers(weights, wires=range(4))\n    return [qml.expval(qml.PauliZ(i)) for i in range(4)]"
+      },
+      {
+        "type": "blockquote",
+        "text": "Treating quantum circuits as differentiable layers lets you benchmark them cleanly inside standard PyTorch training loops."
+      }
+    ]
+  },
+  {
+    "slug": "linuxcnc-raspberry-pi-cnc-router-design",
+    "title": "Designing a LinuxCNC + Raspberry Pi DIY CNC Router",
+    "description": "Notes from leading a student CNC router build combining AutoCAD mechanical design, strength of materials, and LinuxCNC motion control.",
+    "publishDate": "October 2026",
+    "readTime": "5 min read",
+    "tags": ["Mechanical/CNC", "LinuxCNC", "Raspberry Pi"],
+    "sections": [
+      {
+        "type": "p",
+        "text": "Building a DIY CNC router brings together core mechanical engineering subjects—statics, dynamics, strength of materials, machine design, and workshop practices—with real-time embedded motion control."
+      },
+      {
+        "type": "h2",
+        "text": "Mechanical Rigidity Meets Motion Tuning"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Draft structural gantry tolerances and fastener alignments in AutoCAD before fabrication.",
+          "Size stepper scales, acceleration limits, and stepgen timing in LinuxCNC running on Raspberry Pi.",
+          "Prototype auxiliary limit switches and sensor readouts cleanly on ESP32 and Arduino boards."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Anchoring software control in physical frame stiffness and vibration control prevents missed steps and keeps cutting tolerances consistent."
+      }
+    ]
+  },
+  {
+    "slug": "alphafold-pubchem-diffdock-molecular-workflows",
+    "title": "Exploring Viral Mutation & Docking with AlphaFold, PubChem & DiffDock",
+    "description": "Connecting protein structure prediction, ligand datasets, and diffusion docking workflows for Hantavirus and H5N1 exploration.",
+    "publishDate": "September 2026",
+    "readTime": "4 min read",
+    "tags": ["Biotech/Molecular", "AlphaFold", "DiffDock"],
+    "sections": [
+      {
+        "type": "p",
+        "text": "Modern computational biology tools make it practical to chain protein structure prediction, small-molecule retrieval, and blind molecular docking into repeatable Python pipelines."
+      },
+      {
+        "type": "h2",
+        "text": "Workflow Stages"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Inspect viral mutation sequences (such as Hantavirus and H5N1) and generate 3D target conformations with AlphaFold.",
+          "Query PubChem programmatically for canonical ligand SMILES and physicochemical properties.",
+          "Evaluate candidate binding orientations using DiffDock alongside quantum hardware modeling concepts."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Keeping every intermediate structure and binding score logged in SQL or DuckDB makes cross-variant comparisons fast and verifiable."
+      }
+    ]
+  }
+]
